@@ -98,6 +98,7 @@ button {
   width: var(--container-width);
   display: flex;
   justify-content: space-between;
+  align-items: center;
   padding-left: var(--gutter);
   padding-right: var(--gutter);
   /* background-color: red; */
@@ -106,7 +107,7 @@ button {
 .hero-left {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 24px;
 }
 
 .eyebrow {
@@ -114,6 +115,7 @@ button {
   letter-spacing: 2px;
   font-weight: 500;
   font-size: 18px;
+  line-height: 30%;
 }
 
 .hero-name {
@@ -121,8 +123,8 @@ button {
 }
 
 .potrait-img {
-  height: 260px;
-  width: 260px;
+  height: 320px;
+  width: 320px;
   object-fit: cover;
   border-radius: var(--border-radius-round);
   border: 2px solid rgba(192, 193, 255, 0.2);
@@ -134,4 +136,31 @@ button {
 
 .hero {
   padding-top: var(--height-navbar);
+}
+
+.skills{
+  display: flex;
+  gap: 16px;
+}
+
+.skill{
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--border-radius-sm);
+  padding: 8px 16px;
+}
+.work-btn{
+  margin-right: 12px;
+  padding: 16px 24px;
+  background-color: var(--color-secondary);
+  color: var(--color-primary-dark);
+  border-radius: var(--border-radius-md);
+}
+
+.contact-btn{
+background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--border-radius-sm);
+   padding: 16px 24px;
+   color: var(--color-text-muted);
 }
